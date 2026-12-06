@@ -2,6 +2,8 @@
 
 A timer challenge game built with **React 19** and **Vite**, with the in-game title *"The Almost Final Countdown"*. Choose a difficulty, start the countdown, and stop the timer as close to zero as you can without letting it run out. The closer you stop, the higher your score.
 
+🎮 **Live demo:** [khin-second-sense-react.vercel.app](https://khin-second-sense-react.vercel.app)
+
 ### Home
 ![Home screenshot](./screenshots/START.png)
 <br><br>
